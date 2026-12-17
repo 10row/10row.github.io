@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>10ROW</title>
-    <meta name="description" content="10ROW is an independent product studio building and operating focused software businesses.">
+    <title>10ROW | AI Software and Marketing Consulting</title>
+    <meta name="description" content="10ROW is the software and consulting studio of Siren Group International LLC. We build AI software and advise clients on brand strategy, marketing and product launches.">
     <meta property="og:title" content="10ROW">
-    <meta property="og:description" content="An independent product studio for focused software products, applied AI, and operating systems.">
+    <meta property="og:description" content="AI software, brand strategy and marketing consulting from 10ROW, operated by Siren Group International LLC.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#050608">
     <link rel="icon" type="image/svg+xml" href="assets/10row-mark.svg">
@@ -220,6 +220,29 @@
         line-height: 1.34;
         margin: 32px 0 0;
         max-width: 690px;
+      }
+
+      .studio-credit {
+        color: var(--muted);
+        font-size: 0.96rem;
+        margin: 14px 0 0;
+      }
+
+      .studio-credit a,
+      .footer a {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-color: var(--line-strong);
+      }
+
+      .studio-credit a:hover,
+      .footer a:hover {
+        text-decoration-color: var(--red);
+      }
+
+      #company, #systems, #focus {
+        scroll-margin-top: 88px;
       }
 
       .hero-actions {
@@ -524,7 +547,7 @@
 
       .footer {
         border-top: 1px solid var(--line);
-        color: var(--dim);
+        color: var(--muted);
         display: flex;
         flex-wrap: wrap;
         gap: 12px 28px;
@@ -731,7 +754,7 @@
         </svg>
       </a>
       <nav class="site-nav" aria-label="Site navigation">
-        <a href="#systems">Systems</a>
+        <a href="#systems">Services</a>
         <a href="#focus">Focus</a>
         <button class="nav-button" type="button" data-open-contact>Contact</button>
       </nav>
@@ -741,13 +764,14 @@
       <section class="hero" aria-label="10ROW overview">
         <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
         <div class="hero-inner">
-          <p class="kicker">Independent product studio</p>
+          <p class="kicker">Software &amp; consulting</p>
           <h1 class="hero-logo-title" aria-label="10ROW">
             <svg class="hero-wordmark" viewBox="0 0 257 60" role="img" aria-label="10ROW">
               <use href="#logo-10row"></use>
             </svg>
           </h1>
-          <p class="hero-copy">10ROW builds, launches, and operates focused software products across applied AI, consumer internet, and internal operating systems.</p>
+          <p class="hero-copy">We build AI software and advise companies on how to position, launch and market their products.</p>
+          <p class="studio-credit">Operated by <a href="#company">Siren Group International LLC</a></p>
           <div class="hero-actions">
             <button class="button" type="button" data-open-contact>
               Start a conversation <span class="arrow" aria-hidden="true">></span>
@@ -759,43 +783,43 @@
 
       <section class="mission-strip" aria-label="Operating summary">
         <div class="mission-cell">
-          <span>Mode</span>
-          <strong>Build</strong>
-        </div>
-        <div class="mission-cell">
-          <span>Surface</span>
+          <span>Development</span>
           <strong>Software</strong>
         </div>
         <div class="mission-cell">
-          <span>Vector</span>
+          <span>Technology</span>
           <strong>Applied AI</strong>
         </div>
         <div class="mission-cell">
-          <span>Base</span>
-          <strong>Operations</strong>
+          <span>Consulting</span>
+          <strong>Marketing</strong>
+        </div>
+        <div class="mission-cell">
+          <span>Brand</span>
+          <strong>Strategy</strong>
         </div>
       </section>
 
       <section class="section" id="systems">
         <div class="section-inner">
           <div class="section-head reveal">
-            <h2>Launch systems.</h2>
-            <p class="lead">A small studio should still feel operationally precise. 10ROW exists for the unglamorous work that makes software brands real: product direction, vendor setup, support paths, infrastructure, and launch discipline.</p>
+            <h2>What we do.</h2>
+            <p class="lead" id="company">10ROW is the software and consulting studio of Siren Group International LLC, a Wyoming company. We develop our own software products and provide marketing consulting to businesses in the United States.</p>
           </div>
           <div class="systems">
             <article class="system-row reveal">
-              <h3>Product</h3>
-              <p>Concept shaping, prototype loops, product packaging, and launch readiness for focused software products.</p>
+              <h3>Software</h3>
+              <p>We build and maintain AI applications and internal tools that organize project work, track decisions and help teams follow up with customers.</p>
               <span class="system-code">SYS-01</span>
             </article>
             <article class="system-row reveal">
-              <h3>Operations</h3>
-              <p>Domains, email, documentation, payment readiness, vendor correspondence, and account administration.</p>
+              <h3>Marketing consulting</h3>
+              <p>We help clients identify their audience, define what sets their product apart and plan campaigns around a launch. We review the results with the team and recommend what to change.</p>
               <span class="system-code">SYS-02</span>
             </article>
             <article class="system-row reveal">
-              <h3>Infrastructure</h3>
-              <p>Practical systems for internal tools, support workflows, software delivery, and recurring product maintenance.</p>
+              <h3>Brand strategy</h3>
+              <p>We advise teams on brand positioning, product messaging and how to present their services across websites and sales materials.</p>
               <span class="system-code">SYS-03</span>
             </article>
           </div>
@@ -811,7 +835,7 @@
           <div>
             <div class="section-head reveal" style="display:block;margin-bottom:34px;">
               <p class="kicker">Current focus</p>
-              <h2>Focused brands. Real operations.</h2>
+              <h2>Our work.</h2>
             </div>
             <div class="focus-list">
               <div class="focus-item reveal">
@@ -839,8 +863,8 @@
         <div class="section-inner contact-layout">
           <div class="reveal">
             <p class="kicker">Contact</p>
-            <h2>Send signal.</h2>
-            <p class="lead">For vendor, partner, and administrative correspondence, use the form. It routes to 10ROW operations without opening a local email client.</p>
+            <h2>Get in touch.</h2>
+            <p class="lead">Tell us about your product, your customers and what you want to achieve. For software projects, marketing consulting or partnerships, use the form or email <a href="mailto:hello@10row.com">hello@10row.com</a>.</p>
           </div>
           <div class="contact-panel reveal">
             <form class="contact-form" data-contact-form action="https://formsubmit.co/ajax/hello@10row.com" method="POST">
@@ -862,6 +886,8 @@
                 Topic
                 <select name="topic" required>
                   <option value="">Select one</option>
+                  <option>Marketing and brand consulting</option>
+                  <option>Software development</option>
                   <option>Vendor or admin correspondence</option>
                   <option>Product or partnership inquiry</option>
                   <option>Support or operations</option>
@@ -881,8 +907,8 @@
 
     <footer class="footer">
       <span>10ROW</span>
-      <span>Independent software project operations.</span>
-      <span><a href="milo.html">Milo</a> · <a href="milo-privacy.html">Privacy</a> · <a href="milo-terms.html">Terms</a> · hello@10row.com</span>
+      <span>Operated by Siren Group International LLC · Wyoming, USA</span>
+      <span><a href="milo.html">Milo</a> · <a href="milo-privacy.html">Privacy</a> · <a href="milo-terms.html">Terms</a> · <a href="mailto:hello@10row.com">hello@10row.com</a></span>
     </footer>
 
     <div class="drawer" data-contact-drawer aria-hidden="true">
@@ -915,6 +941,8 @@
             Topic
             <select name="topic" required>
               <option value="">Select one</option>
+              <option>Marketing and brand consulting</option>
+              <option>Software development</option>
               <option>Vendor or admin correspondence</option>
               <option>Product or partnership inquiry</option>
               <option>Support or operations</option>
